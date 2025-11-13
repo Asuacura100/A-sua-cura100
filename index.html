@@ -3,53 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia Definitivo de Emagrecimento Saudável: Perca peso de forma natural com receitas e treinos. Ebook Hotmart com garantia!">
     <title>Guia Definitivo de Emagrecimento Saudável - Ebook Exclusivo Hotmart</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Ícones pro -->
     <style>
-        body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; line-height: 1.6; }
-        .header { background: linear-gradient(135deg, #4CAF50, #45a049); color: white; text-align: center; padding: 60px 20px; }
-        .hero { background: linear-gradient(to right, #e8f5e8, #c8e6c9); text-align: center; padding: 80px 20px; }
-        .section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+        body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; line-height: 1.6; overflow-x: hidden; }
+        .header { background: linear-gradient(135deg, #4CAF50, #45a049); color: white; text-align: center; padding: 60px 20px; box-shadow: 0 4px 20px rgba(76,175,80,0.3); }
+        .hero { background: linear-gradient(to right, #e8f5e8, #c8e6c9); text-align: center; padding: 80px 20px; position: relative; }
+        .section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; opacity: 0; transform: translateY(20px); animation: fadeInUp 0.8s ease forwards; }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
         .benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
-        .benefit { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
-        .benefit:hover { transform: translateY(-5px); }
-        .cta-button { background: linear-gradient(135deg, #FF6B35, #F7931E); color: white; padding: 18px 40px; font-size: 20px; font-weight: 600; border: none; border-radius: 50px; cursor: pointer; text-decoration: none; display: inline-block; transition: box-shadow 0.3s; }
-        .cta-button:hover { box-shadow: 0 10px 30px rgba(255,107,53,0.4); }
-        .testimonial { background: #fff; padding: 25px; margin: 20px 0; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 5px solid #4CAF50; }
+        .benefit { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden; }
+        .benefit::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: #4CAF50; transform: scaleX(0); transition: transform 0.3s; }
+        .benefit:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+        .benefit:hover::before { transform: scaleX(1); }
+        .cta-button { background: linear-gradient(135deg, #FF6B35, #F7931E); color: white; padding: 18px 40px; font-size: 20px; font-weight: 600; border: none; border-radius: 50px; cursor: pointer; text-decoration: none; display: inline-block; transition: all 0.3s; box-shadow: 0 5px 15px rgba(255,107,53,0.3); }
+        .cta-button:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(255,107,53,0.4); }
+        .testimonial { background: #fff; padding: 25px; margin: 20px 0; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 5px solid #4CAF50; position: relative; }
+        .testimonial i { color: #4CAF50; margin-right: 10px; }
         .author-bio { background: linear-gradient(to right, #e3f2fd, #bbdefb); padding: 40px; border-radius: 15px; text-align: center; }
+        .author-bio img { border-radius: 50%; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
         .preview { text-align: center; margin: 40px 0; }
         .preview iframe { width: 100%; max-width: 800px; height: 500px; border: none; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
         .trust-badges { display: flex; justify-content: center; gap: 20px; margin: 20px 0; flex-wrap: wrap; }
-        .badge { background: white; padding: 10px 20px; border-radius: 25px; font-size: 12px; font-weight: 600; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        footer { background: #333; color: white; text-align: center; padding: 30px; }
-        @media (max-width: 768px) { .benefits { grid-template-columns: 1fr; } .trust-badges { flex-direction: column; align-items: center; } }
+        .badge { background: white; padding: 12px 24px; border-radius: 25px; font-size: 14px; font-weight: 600; box-shadow: 0 3px 15px rgba(0,0,0,0.1); display: flex; align-items: center; gap: 8px; }
+        .video-container { position: relative; max-width: 800px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .video-container iframe { width: 100%; height: 400px; }
+        footer { background: linear-gradient(135deg, #333, #222); color: white; text-align: center; padding: 40px 20px; }
+        .footer-links { margin: 20px 0; }
+        .footer-links a { color: #ccc; margin: 0 15px; text-decoration: none; transition: color 0.3s; }
+        .footer-links a:hover { color: #4CAF50; }
+        @media (max-width: 768px) { .benefits { grid-template-columns: 1fr; } .trust-badges { flex-direction: column; align-items: center; } .video-container iframe { height: 250px; } }
     </style>
 </head>
 <body>
 
     <!-- Cabeçalho -->
     <header class="header">
-        <h1>🌿 Guia Definitivo de Emagrecimento Saudável</h1>
+        <h1><i class="fas fa-leaf"></i> Guia Definitivo de Emagrecimento Saudável</h1>
         <p>O ebook que já ajudou +10.000 pessoas a perderem peso de forma natural e sustentável!</p>
     </header>
 
-    <!-- Seção Hero -->
+    <!-- Seção Hero com Vídeo -->
     <section class="hero">
         <h2>Transforme Seu Corpo em 30 Dias Sem Dietas Malucas</h2>
         <p>Descubra receitas simples, exercícios fáceis e mindset vencedor. Baixe agora e comece sua jornada!</p>
-        <a href="https://hotmart.com/seu-link-de-checkout" class="cta-button">Adquirir Ebook por R$ 47,90</a>
+        <div class="video-container">
+            <!-- Substitua pelo seu vídeo do YouTube: Copie o embed code e cole aqui -->
+            <iframe src="https://www.youtube.com/embed/SEU_VIDEO_ID_AQUI" title="Vídeo Apresentação do Ebook" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <a href="https://hotmart.com/seu-link-de-checkout" class="cta-button"><i class="fas fa-shopping-cart"></i> Adquirir Ebook por R$ 47,90</a>
         <p><small>Preço promocional: De R$ 97 por apenas R$ 47,90 (válido por tempo limitado!)</small></p>
         <div class="trust-badges">
-            <div class="badge">🔒 Pagamento Seguro</div>
-            <div class="badge">✅ Hotmart Certificada</div>
-            <div class="badge">⭐ Avaliação 4.9/5</div>
+            <div class="badge"><i class="fas fa-lock"></i> Pagamento Seguro SSL</div>
+            <div class="badge"><i class="fas fa-check-circle"></i> Hotmart Certificada</div>
+            <div class="badge"><i class="fas fa-star"></i> Avaliação 4.9/5</div>
+            <div class="badge"><i class="fas fa-shield-alt"></i> Garantia Total</div>
         </div>
     </section>
 
     <!-- Autoridade: Bio do Autor -->
     <section class="section">
         <div class="author-bio">
-            <img src="https://via.placeholder.com/150x150?text=Dr.+Ana+Santos" alt="Dr. Ana Santos" style="border-radius: 50%; margin-bottom: 20px;">
+            <img src="https://via.placeholder.com/150x150?text=Dr.+Ana+Santos" alt="Dra. Ana Santos">
             <h3>Por Dra. Ana Santos</h3>
             <p>Nutricionista com 15 anos de experiência, autora best-seller e palestrante em +50 eventos. "Meu método é baseado em ciência, não em modismos."</p>
         </div>
@@ -57,21 +74,25 @@
 
     <!-- Benefícios -->
     <section class="section" id="beneficios">
-        <h2>Por Que Este Ebook Vai Mudar Sua Vida?</h2>
+        <h2><i class="fas fa-trophy"></i> Por Que Este Ebook Vai Mudar Sua Vida?</h2>
         <div class="benefits">
             <div class="benefit">
+                <i class="fas fa-apple-alt" style="font-size: 3em; color: #4CAF50; margin-bottom: 15px;"></i>
                 <h3>🍏 Receitas Práticas</h3>
                 <p>50+ receitas low-carb, veganas e rápidas para o dia a dia.</p>
             </div>
             <div class="benefit">
+                <i class="fas fa-dumbbell" style="font-size: 3em; color: #4CAF50; margin-bottom: 15px;"></i>
                 <h3>💪 Treinos em Casa</h3>
                 <p>Planos semanais sem academia. Resultados visíveis em semanas!</p>
             </div>
             <div class="benefit">
+                <i class="fas fa-brain" style="font-size: 3em; color: #4CAF50; margin-bottom: 15px;"></i>
                 <h3>🧠 Mindset Anti-Rebote</h3>
                 <p>Técnicas comprovadas para manter o peso perdido para sempre.</p>
             </div>
             <div class="benefit">
+                <i class="fas fa-gift" style="font-size: 3em; color: #4CAF50; margin-bottom: 15px;"></i>
                 <h3>📱 Bônus Exclusivos</h3>
                 <p>App de tracking + grupo VIP no Telegram por 30 dias.</p>
             </div>
@@ -80,54 +101,61 @@
 
     <!-- Amostra do Produto -->
     <section class="section" id="amostra">
-        <h2>Veja uma Amostra Gratuita do Ebook</h2>
+        <h2><i class="fas fa-eye"></i> Veja uma Amostra Gratuita do Ebook</h2>
         <p>Confira as primeiras páginas para sentir a qualidade do conteúdo.</p>
         <div class="preview">
-            <!-- Substitua pelo link real do seu PDF preview (ex: Google Drive ou Hotmart) -->
             <iframe src="https://docs.google.com/viewer?url=https://exemplo.com/preview.pdf&embedded=true"></iframe>
         </div>
         <p><small>Não consegue ver? <a href="https://exemplo.com/preview.pdf" target="_blank">Baixe a amostra aqui</a>.</small></p>
     </section>
 
-    <!-- Depoimentos (Avaliações) -->
+    <!-- Depoimentos -->
     <section class="section" id="depoimentos">
-        <h2>O Que Nossas Alunas Estão Dizendo</h2>
+        <h2><i class="fas fa-quote-left"></i> O Que Nossas Alunas Estão Dizendo</h2>
         <div class="testimonial">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
             <p>"Perdi 8kg em 1 mês sem passar fome! O ebook é incrível, super prático."</p>
-            <cite>- Carla Mendes, 35 anos ⭐⭐⭐⭐⭐</cite>
+            <cite>- Carla Mendes, 35 anos</cite>
         </div>
         <div class="testimonial">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
             <p>"Finalmente um guia que funciona. A Dra. Ana é uma referência! Recomendo 100%."</p>
-            <cite>- Roberto Lima, 42 anos ⭐⭐⭐⭐⭐</cite>
+            <cite>- Roberto Lima, 42 anos</cite>
         </div>
         <div class="testimonial">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
             <p>"As receitas salvaram minha rotina. Nota 10 para o suporte também."</p>
-            <cite>- Juliana Costa, 28 anos ⭐⭐⭐⭐⭐</cite>
+            <cite>- Juliana Costa, 28 anos</cite>
         </div>
     </section>
 
-    <!-- Garantia e Confiança -->
+    <!-- Garantia -->
     <section class="section" style="background: linear-gradient(to right, #fff3e0, #ffe0b2); text-align: center;">
-        <h2>Garantia Total de Satisfação</h2>
+        <h2><i class="fas fa-umbrella"></i> Garantia Total de Satisfação</h2>
         <p>7 dias para testar. Se não amar, devolvemos 100% do seu dinheiro. Sem burocracia!</p>
         <div class="trust-badges">
-            <div class="badge">🛡️ Garantia Hotmart</div>
-            <div class="badge">📱 Acesso Imediato</div>
-            <div class="badge">💳 Parcelado em 12x</div>
+            <div class="badge"><i class="fas fa-clock"></i> 7 Dias de Teste</div>
+            <div class="badge"><i class="fas fa-credit-card"></i> Parcelado em 12x</div>
+            <div class="badge"><i class="fas fa-mobile-alt"></i> Acesso Imediato</div>
         </div>
     </section>
 
-    <!-- Chamada para Ação Final -->
+    <!-- CTA Final -->
     <section class="section" style="background: linear-gradient(135deg, #4CAF50, #45a049); color: white; text-align: center;">
-        <h2>Pronto para Seu Novo Eu?</h2>
+        <h2><i class="fas fa-rocket"></i> Pronto para Seu Novo Eu?</h2>
         <p>Milhares de pessoas já transformaram suas vidas. É a sua vez!</p>
-        <a href="https://hotmart.com/seu-link-de-checkout" class="cta-button">Comprar Agora - R$ 47,90</a>
+        <a href="https://hotmart.com/seu-link-de-checkout" class="cta-button"><i class="fas fa-arrow-right"></i> Comprar Agora - R$ 47,90</a>
         <p><small>Acesso instantâneo após pagamento. Hotmart garante segurança total.</small></p>
     </section>
 
-    <!-- Rodapé -->
+    <!-- Footer Pro -->
     <footer>
-        <p>&copy; 2025 Guia Definitivo de Emagrecimento Saudável. Todos os direitos reservados. | <a href="#privacidade" style="color: #ccc;">Política de Privacidade</a> | <a href="#termos" style="color: #ccc;">Termos de Uso</a></p>
+        <div class="footer-links">
+            <a href="#privacidade"><i class="fas fa-shield-alt"></i> Política de Privacidade</a>
+            <a href="#termos"><i class="fas fa-file-contract"></i> Termos de Uso</a>
+            <a href="#contato"><i class="fas fa-envelope"></i> Contato</a>
+        </div>
+        <p>&copy; 2025 Guia Definitivo de Emagrecimento Saudável. Todos os direitos reservados. Desenvolvido com <i class="fas fa-heart" style="color: #FF6B35;"></i> por xAI Grok.</p>
     </footer>
 
 </body>
